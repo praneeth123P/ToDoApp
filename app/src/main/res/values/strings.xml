@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ToDoApp</string>
+    <string name="add">ADD</string>
+    <string name="no_tasks_yet">No Tasks Yet</string>
+    <string name="enter_your_task">Enter your task</string>
+    <string name="todo">TODO</string>
+</resources>
